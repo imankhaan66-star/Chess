@@ -12,7 +12,7 @@
                     <key>kind</key>
                     <string>software-package</string>
                     <key>url</key>
-                    <string>https://github.com/imankhaan66-star/Chess/releases/download/Release/coinmastermod.ipa</string>
+                    <string>https://github.com/imankhaan66-star/Chess/releases/download/Release/gardenscapesmod.ipa</string>
                 </dict>
             </array>
             <key>metadata</key>
@@ -24,7 +24,7 @@
                 <key>kind</key>
                 <string>software</string>
                 <key>title</key>
-                <string>Coin Master Mod</string>
+                <string>GardenScapes Mod</string>
             </dict>
         </dict>
     </array>
